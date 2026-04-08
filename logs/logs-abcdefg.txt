@@ -1,0 +1,86 @@
+2025-02-01 10:01:22 INFO User login successful userId=42
+2025-02-01 10:01:35 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:01:35 INFO Analysis started jobId=1001 userId=42
+2025-02-01 10:01:36 INFO Analysis complete jobId=1001 duration=1.2s
+2025-02-01 10:01:36 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:02:10 ERROR Database timeout db=postgres retries=3
+2025-02-01 10:02:15 INFO Database connection restored latency=42ms
+2025-02-01 10:02:55 INFO User logout userId=42 sessionDuration=93s
+2025-02-01 10:03:10 INFO User login successful userId=87
+2025-02-01 10:03:12 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:03:12 ERROR Validation failed endpoint=/analyze error=missing_field field=data
+2025-02-01 10:03:12 INFO Response sent endpoint=/analyze status=422
+2025-02-01 10:03:45 INFO Request received endpoint=/health method=GET
+2025-02-01 10:03:45 INFO Response sent endpoint=/health status=200
+2025-02-01 10:04:01 INFO Analysis started jobId=1002 userId=87
+2025-02-01 10:04:03 INFO Analysis complete jobId=1002 duration=2.1s
+2025-02-01 10:04:03 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:04:55 INFO User login successful userId=15
+2025-02-01 10:05:00 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:05:01 ERROR Analysis failed jobId=1003 error=null_pointer
+2025-02-01 10:05:01 INFO Response sent endpoint=/analyze status=500
+2025-02-01 10:05:01 ERROR Unhandled exception traceback=core.py:line44
+2025-02-01 10:05:20 INFO User logout userId=87 sessionDuration=130s
+2025-02-01 10:05:45 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:05:46 INFO Analysis started jobId=1004 userId=15
+2025-02-01 10:05:47 INFO Analysis complete jobId=1004 duration=0.9s
+2025-02-01 10:05:47 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:06:00 INFO Scheduled job started job=cleanup_temp_files
+2025-02-01 10:06:01 INFO Scheduled job complete job=cleanup_temp_files filesRemoved=34
+2025-02-01 10:06:30 INFO User login successful userId=200
+2025-02-01 10:06:31 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:06:32 INFO Analysis started jobId=1005 userId=200
+2025-02-01 10:06:34 INFO Analysis complete jobId=1005 duration=1.8s
+2025-02-01 10:06:34 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:07:00 ERROR Database timeout db=redis retries=2
+2025-02-01 10:07:02 INFO Cache populated key=user_session_200
+2025-02-01 10:07:15 INFO Request received endpoint=/health method=GET
+2025-02-01 10:07:15 INFO Response sent endpoint=/health status=200
+2025-02-01 10:07:30 INFO User logout userId=15 sessionDuration=155s
+2025-02-01 10:07:50 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:07:50 ERROR Rate limit exceeded userId=200 endpoint=/analyze
+2025-02-01 10:07:50 INFO Response sent endpoint=/analyze status=429
+2025-02-01 10:08:10 INFO User login successful userId=55
+2025-02-01 10:08:12 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:08:13 INFO Analysis started jobId=1006 userId=55
+2025-02-01 10:08:14 INFO Analysis complete jobId=1006 duration=1.1s
+2025-02-01 10:08:14 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:08:30 ERROR Disk write failed path=/tmp/results/1006 error=permission_denied
+2025-02-01 10:09:00 INFO Scheduled job started job=db_health_check
+2025-02-01 10:09:00 INFO Scheduled job complete job=db_health_check status=healthy
+2025-02-01 10:09:15 INFO User logout userId=200 sessionDuration=165s
+2025-02-01 10:09:20 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:09:20 ERROR Auth token expired userId=55 endpoint=/analyze
+2025-02-01 10:09:20 INFO Response sent endpoint=/analyze status=401
+2025-02-01 10:09:35 INFO User login successful userId=55
+2025-02-01 10:09:40 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:09:41 INFO Analysis started jobId=1007 userId=55
+2025-02-01 10:09:43 INFO Analysis complete jobId=1007 duration=2.3s
+2025-02-01 10:09:43 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:10:05 INFO Auto-scaling triggered current=2 target=4 reason=cpu
+2025-02-01 10:10:10 INFO New worker started workerId=w3
+2025-02-01 10:10:10 INFO New worker started workerId=w4
+2025-02-01 10:10:30 INFO User login successful userId=301
+2025-02-01 10:10:32 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:10:33 INFO Analysis started jobId=1008 userId=301
+2025-02-01 10:10:34 INFO Analysis complete jobId=1008 duration=1.0s
+2025-02-01 10:10:34 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:11:00 INFO Request received endpoint=/health method=GET
+2025-02-01 10:11:00 INFO Response sent endpoint=/health status=200
+2025-02-01 10:11:15 ERROR Config reload failed reason=invalid_yaml file=config.yaml
+2025-02-01 10:11:45 INFO User logout userId=55 sessionDuration=130s
+2025-02-01 10:12:00 INFO Analysis started jobId=1009 userId=301
+2025-02-01 10:12:03 INFO Analysis complete jobId=1009 duration=3.0s
+2025-02-01 10:12:03 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:12:35 INFO User login successful userId=99
+2025-02-01 10:12:40 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:12:40 ERROR Validation failed endpoint=/analyze error=invalid_type field=data expected=dict got=list
+2025-02-01 10:12:40 INFO Response sent endpoint=/analyze status=422
+2025-02-01 10:13:00 INFO Scheduled job started job=rotate_logs
+2025-02-01 10:13:01 INFO Scheduled job complete job=rotate_logs filesArchived=7
+2025-02-01 10:13:15 INFO User logout userId=301 sessionDuration=165s
+2025-02-01 10:13:30 INFO Request received endpoint=/analyze method=POST
+2025-02-01 10:13:31 INFO Analysis started jobId=1010 userId=99
+2025-02-01 10:13:32 INFO Analysis complete jobId=1010 duration=1.4s
+2025-02-01 10:13:32 INFO Response sent endpoint=/analyze status=200
+2025-02-01 10:13:50 INFO User logout userId=99 sessionDuration=75s
